@@ -3,6 +3,30 @@
 
 # Microchip MPLAB® Harmony 3 Release Notes
 
+## Harmony 3 driver and system service application examples for SAMA5D2 family v3.7.2
+
+### Development kit and demo application support
+
+Following table provides number of driver and system service examples available for different development kits.
+
+| Development Kits  | MPLAB X applications |
+|:-----------------:|:-------------------:|
+| [SAMA5D29 Curiosity Development Board](https://www.microchip.com/en-us/development-tool/EV07R15A) | 32 |
+| [SAMA5D27-SOM1-EK1](https://www.microchip.com/DevelopmentTools/ProductDetails/atsama5d27-som1-ek1) | 5 |
+| [ATSAMA5D27-WLSOM1 Evaluation Kit](https://www.microchip.com/en-us/development-tool/DM320117) | 1 |
+
+### New Features
+
+- None
+
+### Bug fixes
+
+- Updated demos driver sst26_read_write and fs sqi_flash_fat for IAR compatibility.
+
+### Known Issues
+
+- None
+
 ## Harmony 3 driver and system service application examples for SAMA5D2 family v3.7.1
 
 ### Development kit and demo application support
